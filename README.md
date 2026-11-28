@@ -23,5 +23,4 @@ Student ID: .......42 (X = 42)
     code/      subnetlab.py, test_subnetlab.py, routes.csv
     evidence/  sample_output.txt, test_run.txt,
                os_routing_table.txt, screenshots/
-    plan/      addressing_plan.md, topology.png
     report/    report.pdf, demo_notes.md

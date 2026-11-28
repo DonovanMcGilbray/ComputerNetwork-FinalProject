@@ -309,7 +309,7 @@ def cmd_lookup(args):
         if route is None:
             print("%-16s -> DROP | %s" % (text, why))
         else:
-            print("%-16s -> %-18s via %-15s on %-5s on %-5s | %s" %(
+            print("%-16s -> %-18s via %-15s on %-5s | %s" %(
                 text, route["text"], route["next_hop"], route["iface"], why))
 
 def cmd_v6(args):
